@@ -1,0 +1,10 @@
+{
+    "name": "arsh/shopify-stock-sync",
+    "description": "Keeps a MySQL stock table in step with Shopify orders. Plain PHP, no framework.",
+    "type": "project",
+    "require": { "php": ">=8.2", "ext-mysqli": "*" },
+    "require-dev": { "phpunit/phpunit": "^11.0" },
+    "autoload": { "psr-4": { "StockSync\\": "src/" } },
+    "autoload-dev": { "psr-4": { "StockSync\\Tests\\": "tests/" } },
+    "scripts": { "test": "phpunit" }
+}

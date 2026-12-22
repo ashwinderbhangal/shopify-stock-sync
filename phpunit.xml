@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true" failOnWarning="true" cacheDirectory=".phpunit.cache">
+    <testsuites><testsuite name="all"><directory>tests</directory></testsuite></testsuites>
+    <php>
+        <!-- Real environment variables win over these. -->
+        <env name="DB_HOST" value="127.0.0.1"/>
+        <env name="DB_PORT" value="3306"/>
+        <env name="DB_USER" value="root"/>
+        <env name="DB_PASSWORD" value=""/>
+        <env name="DB_NAME" value="stock_sync_test"/>
+    </php>
+</phpunit>
